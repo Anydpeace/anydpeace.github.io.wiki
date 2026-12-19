@@ -1,7 +1,4 @@
-<body>
-<!--StartFragment-->
-<p><strong>tPoseidon</strong></p>
---
+tPoseidon
 <ul>
 <li><a href="wiki/Home">Home</a></li>
 </ul>
