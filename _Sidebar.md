@@ -1,4 +1,4 @@
-`<html>
+<html>
 <body>
 <!--StartFragment-->
 <p><strong>tPoseidon</strong></p>
@@ -68,4 +68,4 @@
 <li><a href="[wiki/Troubleshooting-and-FAQ](https://github.com/DeltaForceT/tPoseidon/wiki/Troubleshooting-and-FAQ)">Troubleshooting and FAQ</a></li>
 <li><a href="https://discord.gg/7nvdKhMhE" rel="nofollow">Discord</a></li>
 <li><a href="https://github.com/DeltaForceT/tPoseidon/releases">Downloads</a></li>
-</ul>```
+</ul>
