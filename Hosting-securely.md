@@ -155,4 +155,5 @@ tposeidon security disallow 198.51.100.4
 * 플레이어 비밀번호가 웹 포트로 이동합니다. HTTPS를 사용하세요.
 * 업데이트: 플레이어에게는 본인 파일만 배포하고, 원본 게임 파일은 절대 배포하지 마세요.
 * 보안 문제: 외부에서 서버를 다운시키거나 다른 플레이어 데이터를 읽거나 비밀번호 없이 로그인하는 방법을 발견했다면 공개적으로 게시하지 마세요. 저장소의 Security 탭에 있는 "Report a vulnerability" 버튼을 사용하세요: https://github.com/DeltaForceT/tPoseidon/security
-* 최신 버전에만 수정 사항이 제공되므로 서버를 최신 상태로 유지하세요. *Updating and backups*를 참고하세요.
+
+최신 버전에서만 버그 수정이 이루어지므로 서버를 항상 최신 상태로 유지하세요. [업데이트 및 백업을](https://github.com/DeltaForceT/tPoseidon/wiki/Updating-and-backups) 참조하십시오 .
